@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  --primary-bg: #0a0a0a;
+  --secondary-bg: #1a1a1a;
+  --accent: #00d4ff;
+  --accent-secondary: #ff6b6b;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --card-bg: rgba(255,255,255,0.05);
+  --border: rgba(255,255,255,0.1);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+#about,
+#features,
+#how-it-works,
+#contact {
+  scroll-margin-top: 88px;
+}
